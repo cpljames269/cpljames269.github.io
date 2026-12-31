@@ -3,170 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#142536">
-<title>James Anderson | Systems Administrator</title>
-<meta name="description" content="James Anderson — systems administration, Microsoft 365, identity security, infrastructure recovery and IT operations.">
-<link rel="icon" href="https://avatars.githubusercontent.com/u/204924200?v=4">
+<meta name="description" content="James Anderson — Microsoft 365 administration, cloud operations, identity security, infrastructure recovery and IT automation.">
+<title>James Anderson — Systems Administration & Microsoft 365</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#142536;--navy-deep:#0e1b29;--slate:#20384a;--ivory:#f7f4ee;--paper:#fffdf9;--brass:#c9ac79;--gold:#765a32;--ink:#182b38;--muted:#52616a;--line:#d8d5ce;--white:#fffdf8}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);background:var(--ivory);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
-a:focus-visible{outline:3px solid #b78a49;outline-offset:5px}
-a:hover{text-decoration-thickness:2px}
-.wrap{width:min(1180px,calc(100% - 112px));margin-inline:auto}
-.dark{color:var(--white);background:var(--navy)}
-.skip{position:absolute;left:12px;top:-200px;background:white;color:var(--navy);padding:12px;z-index:5}.skip:focus{top:12px}
-header{border-bottom:1px solid #ffffff26}
-.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:26px}
-.wordmark{font-weight:700;letter-spacing:.02em;text-decoration:none;font-size:18px;white-space:nowrap;display:flex;align-items:center;gap:11px}
-.mark{display:grid;place-items:center;width:37px;height:37px;border:1px solid var(--brass);color:var(--brass);font:600 17px/1 Georgia,serif;letter-spacing:-.04em}
-nav{display:flex;align-items:center;gap:26px;font-size:14px;color:#d3dbe1}
-nav a{text-decoration:none}nav a:hover{color:var(--brass)}
-.nav-resume{border:1px solid #ffffff48;padding:8px 14px}
-.hero{display:grid;grid-template-columns:1.13fr .87fr;gap:62px;align-items:center;padding-top:76px;padding-bottom:64px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 15px}
-h1,h2,h3,p{margin-top:0}
-h1{font:400 clamp(48px,5.5vw,82px)/.99 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin-bottom:25px}
-h1 span{display:block;color:var(--brass)}
-.hero-copy{font-size:18px;color:#d3dfe6;max-width:570px;margin:0 0 30px;line-height:1.65}
-.actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.button{display:inline-flex;min-height:45px;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;padding:11px 18px;font-size:14px;border:1px solid transparent}
-.primary{background:var(--brass);color:var(--navy-deep)}.primary:hover{background:#dfc18a}
-.secondary{border-color:#ffffff54;color:var(--white)}.secondary:hover{border-color:var(--brass)}
-.scope{border:1px solid #8099a34d;padding:25px 28px;background:var(--navy-deep)}
-.scope-top{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #ffffff24;padding-bottom:14px;margin-bottom:21px}
-.scope-top strong{font-size:14px}.scope-top span{font:11px/1.4 ui-monospace,monospace;color:#a8b9c6;text-align:right}
-.diagram{display:grid;grid-template-columns:1fr 1fr;gap:11px;position:relative}
-.node{background:#1b3042;border:1px solid #4b6576;padding:14px;min-width:0}
-.node b{display:block;font-size:14px;color:#f9f6ee}.node small{display:block;color:#bacbd6;font-size:12px;line-height:1.5;margin-top:4px}
-.node.core{grid-column:1/-1;border-color:var(--brass);text-align:center;padding:17px;background:#24384a}
-.node.core small{color:#d4c4a3}.diagram .connector{grid-column:1/-1;height:22px;display:grid;grid-template-columns:1fr 1fr;position:relative;margin:-11px 0}
-.connector:before{content:"";position:absolute;left:25%;right:25%;top:50%;height:1px;background:#6b8595}.connector:after{content:"";height:50%;width:1px;position:absolute;top:0;left:50%;background:#6b8595}
-.connector i{width:1px;background:#6b8595;height:50%;align-self:end;justify-self:center}
-.scope-foot{margin:18px 0 0;color:#a8b9c6;line-height:1.45;font-size:12px}
-.metrics{display:grid;grid-template-columns:1.25fr repeat(3,1fr);border-top:1px solid #ffffff2d;padding:26px 0 31px;gap:24px;align-items:center}
-.metrics-intro{font-size:13px;color:#c2d0da;line-height:1.5;max-width:185px}.metrics-intro strong{display:block;color:var(--white);font-size:15px;margin-bottom:5px}
-.metric{border-left:1px solid #ffffff30;padding-left:24px}.metric strong{font:400 47px/1 Georgia,serif;display:block;color:var(--brass);letter-spacing:-.04em}.metric span{font-size:14px;color:#d6dfe5;display:block;margin-top:8px}
-section{scroll-margin-top:22px}
-.section{padding:72px 0}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:28px}
-h2{font:400 clamp(32px,4vw,48px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:0}
-.section-head p{color:var(--muted);max-width:400px;font-size:14px;margin:0}
-.case{display:grid;grid-template-columns:.92fr 1.08fr;gap:46px;padding:33px 0;border-top:1px solid var(--line);align-items:center}
-.case:last-child{border-bottom:1px solid var(--line)}
-.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.105em;color:var(--gold);font-weight:700;margin-bottom:10px}
-h3{font:400 31px/1.15 Georgia,serif;letter-spacing:-.025em;margin-bottom:14px}
-.case p{color:#3f515d;margin-bottom:12px}
-.stack-tags{font-size:13px;color:var(--gold);font-weight:650;line-height:1.8;margin:12px 0 0}
-.process{background:var(--paper);border:1px solid var(--line);padding:23px 25px}
-.process-title{display:block;font-size:12px;letter-spacing:.075em;text-transform:uppercase;font-weight:750;color:var(--muted);margin-bottom:13px}
-.process ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.process li{position:relative;border-top:3px solid var(--brass);padding:12px 1px 0;min-width:0}
-.process li:not(:last-child):after{content:"→";position:absolute;right:-14px;top:9px;color:var(--gold);font-weight:bold}
-.process b{display:block;font-size:14px;line-height:1.3;margin-bottom:5px}.process li span{display:block;color:var(--muted);font-size:12px;line-height:1.5}
-.process-note{font-size:12px!important;color:var(--muted)!important;margin:15px 0 0!important}
-.tech{background:#eae6dd;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.expertise{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
-.expertise article{border-top:2px solid #aa8c5a;padding-top:19px}
-.expertise h3{font:700 19px/1.25 system-ui,sans-serif;letter-spacing:0;margin-bottom:12px}
-.expertise p{font-size:14px;color:#40515d;margin:0}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.project{border-top:2px solid var(--gold);padding:19px 0 0;display:flex;flex-direction:column;align-items:flex-start}
-.project h3{font:700 18px/1.4 system-ui,sans-serif;letter-spacing:0;margin:0 0 10px}.project p{color:var(--muted);font-size:15px;flex:1;margin:0 0 15px}
-.project a{color:var(--gold);font-size:14px;font-weight:700}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:70px}
-.about h2{margin-bottom:19px}.about p{color:#3f515d}
-.credentials{padding:0;margin:0;list-style:none}.credentials li{border-top:1px solid var(--line);padding:15px 0}.credentials li:last-child{border-bottom:1px solid var(--line)}
-.credentials strong{display:block;font-size:16px}.credentials span{color:var(--muted);font-size:14px}
-.contact{display:flex;justify-content:space-between;gap:25px;align-items:center;padding:45px 0}
-.contact h2{color:var(--white);margin-bottom:10px}.contact p{color:#c2d1da;margin:0;overflow-wrap:anywhere}
-footer{background:var(--navy-deep);color:#c0cdd5;font-size:13px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:20px 0}
-.footer-links{display:flex;gap:19px;flex-wrap:wrap}
-@media(max-width:1000px){.wrap{width:calc(100% - 64px)}.hero{gap:35px;padding-top:55px}.scope{padding:21px}.case{gap:28px}.about{gap:36px}nav{gap:16px}}
-@media(max-width:760px){.wrap{width:calc(100% - 36px)}.header-inner{padding:16px 0;display:block}.wordmark{margin-bottom:14px}nav{gap:12px 20px;flex-wrap:wrap;font-size:13px}.nav-resume{padding:4px 10px}.hero{grid-template-columns:1fr;gap:33px;padding:43px 0 34px}h1{font-size:clamp(43px,10.5vw,66px)}.hero-copy{font-size:16px}.scope{padding:20px}.metrics{grid-template-columns:repeat(3,1fr);gap:12px;padding:23px 0 27px}.metrics-intro{grid-column:1/-1;max-width:100%}.metric{padding-left:10px}.metric strong{font-size:38px}.metric span{font-size:12px;line-height:1.4}.section{padding:48px 0}.section-head{display:block}.section-head p{margin-top:12px}.case,.about{grid-template-columns:1fr;gap:18px}.case{padding:24px 0}.process{padding:17px}.expertise,.projects{grid-template-columns:1fr;gap:23px}.contact{display:block;padding:35px 0}.contact .actions{margin-top:20px}h3{font-size:27px}}
-@media(max-width:380px){.scope{padding:15px}.node{padding:10px}.process ol{gap:12px}.process li:not(:last-child):after{right:-11px}.metric strong{font-size:33px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--navy:#142536;--navy2:#1b3042;--ivory:#f7f4ee;--paper:#fffdf9;--brass:#c9ac79;--brass-dark:#92734a;--ink:#182b38;--muted:#65717a;--line:#ded9cf;--soft:#ece7dd;--white:#fffdf8;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--display:Manrope,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--brass);outline-offset:4px}.wrap{width:min(1240px,calc(100% - 96px));margin:auto}.dark{background:var(--navy);color:var(--white)}.mono{font:11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}.skip{position:absolute;top:-100px;left:12px;background:white;color:var(--navy);padding:10px;z-index:9}.skip:focus{top:12px}
+header{position:sticky;top:0;z-index:8;background:rgba(20,37,54,.97);border-bottom:1px solid #ffffff20;backdrop-filter:blur(12px)}.header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{font:700 16px var(--display);letter-spacing:.01em;text-decoration:none;white-space:nowrap}.brand span{color:var(--brass)}nav{display:flex;align-items:center;gap:30px;color:#d7e0e5;font-size:13px}nav a{text-decoration:none}nav a:hover{color:var(--brass)}.nav-cta{border:1px solid #ffffff55;padding:8px 13px}
+.hero{padding:104px 0 76px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);gap:8%;align-items:center}.eyebrow{color:var(--brass);margin:0 0 22px}.hero h1{font:500 clamp(54px,7vw,96px)/.99 var(--display);letter-spacing:-.075em;margin:0 0 28px;max-width:780px}.hero h1 em{font-style:normal;color:var(--brass)}.lede{font-size:18px;line-height:1.75;color:#d3dde4;max-width:640px;margin:0 0 32px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid transparent;transition:transform .18s,background .18s,border-color .18s}.button:hover{transform:translateY(-2px)}.primary{background:var(--brass);color:var(--navy)}.primary:hover{background:#ddc18f}.secondary{border-color:#ffffff60;color:var(--white)}.secondary:hover{border-color:var(--brass)}
+.profile-panel{border:1px solid #ffffff30;background:linear-gradient(145deg,#20394d,#102131);padding:28px 30px 26px;position:relative}.panel-top{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid #ffffff24;padding-bottom:17px;margin-bottom:25px}.panel-top strong{font:600 13px var(--display)}.status{display:flex;align-items:center;gap:8px;color:#c8d5dc;font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#9db69d;box-shadow:0 0 0 4px #9db69d20}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}.stat{padding:19px 14px 20px 0;border-bottom:1px solid #ffffff20}.stat:nth-child(odd){border-right:1px solid #ffffff20}.stat:nth-child(even){padding-left:22px}.stat:nth-last-child(-n+2){border-bottom:0}.stat strong{display:block;font:500 43px/1 var(--display);letter-spacing:-.06em;color:var(--brass)}.stat span{display:block;color:#d1dce2;font-size:12px;margin-top:9px}.panel-foot{border-top:1px solid #ffffff24;padding-top:17px;color:#aebec8;font:11px/1.6 var(--mono)}
+.hero-bottom{border-top:1px solid #ffffff28;display:flex;justify-content:space-between;gap:25px;align-items:center;padding:19px 0 23px;color:#c2d0d9;font-size:12px}.focus-list{display:flex;flex-wrap:wrap;gap:10px 22px}.focus-list span:before{content:"/";color:var(--brass);margin-right:9px}
+.section{padding:90px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:42px}.section-no{color:var(--brass-dark);margin-bottom:10px}.section-head h2{font:500 clamp(37px,4.5vw,58px)/1.05 var(--display);letter-spacing:-.065em;margin:0}.section-intro{max-width:390px;color:var(--muted);font-size:14px;margin:0}
+.case{display:grid;grid-template-columns:80px minmax(0,.88fr) minmax(0,1.12fr);gap:28px 34px;padding:35px 0;border-top:1px solid var(--line);align-items:start}.case:last-child{border-bottom:1px solid var(--line)}.case-index{font:12px var(--mono);color:var(--brass-dark);padding-top:5px}.case-kicker{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--brass-dark);margin:0 0 13px}.case h3{font:600 27px/1.2 var(--display);letter-spacing:-.045em;margin:0 0 15px}.case-copy{color:#45545d;margin:0 0 17px;font-size:15px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font:10px var(--mono);color:#46545c;border:1px solid #d4cec3;padding:5px 8px}.case-detail{background:var(--paper);border:1px solid var(--line);padding:23px 25px}.detail-label{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:17px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:2px solid var(--brass);padding-top:12px}.step b{font:700 13px var(--display);display:block;margin-bottom:6px}.step p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}.detail-note{font-size:11px;color:var(--muted);margin:17px 0 0}
+.band{background:var(--soft);border-block:1px solid var(--line)}.capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.cap{border-top:2px solid var(--brass-dark);padding-top:19px}.cap .mono{color:var(--brass-dark)}.cap h3{font:600 20px var(--display);letter-spacing:-.03em;margin:12px 0}.cap p{font-size:14px;color:#4d5b63;margin:0}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{min-height:260px;border:1px solid var(--line);background:var(--paper);padding:23px;display:flex;flex-direction:column;align-items:flex-start;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-4px);border-color:var(--brass-dark)}.project-mark{font:11px var(--mono);color:var(--brass-dark);border:1px solid var(--line);padding:6px 8px;margin-bottom:24px}.project h3{font:600 20px var(--display);letter-spacing:-.035em;margin:0 0 10px}.project p{font-size:14px;color:var(--muted);margin:0 0 22px}.project a{font-size:13px;font-weight:700;color:var(--brass-dark);margin-top:auto}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:9%}.about-copy h2{font:500 clamp(37px,4.5vw,58px)/1.05 var(--display);letter-spacing:-.065em;margin:0 0 23px}.about-copy p{color:#485760;max-width:660px}.credentials{list-style:none;padding:0;margin:0}.credentials li{padding:16px 0;border-top:1px solid var(--line)}.credentials li:last-child{border-bottom:1px solid var(--line)}.credentials strong{display:block;font:600 14px var(--display)}.credentials span{font-size:12px;color:var(--muted)}.credentials a{color:var(--brass-dark)}
+.contact{padding:62px 0;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font:500 clamp(38px,5vw,60px)/1 var(--display);letter-spacing:-.06em;margin:0 0 12px}.contact p{margin:0;color:#cbd6dd;font-size:14px}.contact p a{color:var(--brass)}footer{background:#0e1b29;color:#b9c6ce;font-size:12px}.footer{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0}.footer-links{display:flex;gap:20px}.footer a{text-decoration:none}.footer a:hover{color:var(--brass)}
+@media(max-width:900px){.wrap{width:calc(100% - 56px)}nav{gap:18px}.hero{gap:40px;grid-template-columns:1fr  .85fr;padding-top:78px}.case{grid-template-columns:48px 1fr 1.1fr;gap:22px}.section{padding:70px 0}}
+@media(max-width:680px){.wrap{width:calc(100% - 38px)}.header{height:auto;min-height:70px;display:block;padding:15px 0}.brand{display:block;margin-bottom:12px}nav{gap:12px 18px;flex-wrap:wrap;font-size:12px}.nav-cta{padding:4px 8px}.hero{grid-template-columns:1fr;padding:56px 0 35px;gap:38px}.hero h1{font-size:clamp(49px,13vw,76px)}.lede{font-size:16px}.profile-panel{padding:22px}.stat strong{font-size:37px}.hero-bottom{display:block}.focus-list{margin-top:11px}.section{padding:60px 0}.section-head{display:block;margin-bottom:28px}.section-intro{margin-top:14px}.case{grid-template-columns:34px 1fr;gap:10px 16px;padding:27px 0}.case-detail{grid-column:2}.case h3{font-size:24px}.steps{gap:12px}.case-copy{font-size:14px}.capabilities,.projects{grid-template-columns:1fr;gap:17px}.cap{padding-top:15px}.project{min-height:0}.project-mark{margin-bottom:16px}.about-grid{grid-template-columns:1fr;gap:32px}.contact{display:block;padding:44px 0}.contact .button{margin-top:20px}.footer{display:block}.footer-links{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<a href="#main" class="skip">Skip to content</a>
-<header class="dark"><div class="wrap header-inner">
-<a href="#" class="wordmark"><span class="mark" aria-hidden="true">JA</span> James Anderson</a>
-<nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#expertise">Experience</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><a class="nav-resume" href="James_Anderson_Resume.pdf">Resume ↗</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header">
+<a class="brand" href="#top">JAMES ANDERSON<span> / IT OPERATIONS</span></a>
+<nav aria-label="Main navigation"><a href="#work">Experience</a><a href="#capabilities">Capabilities</a><a href="#projects">Projects</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact</a></nav>
 </div></header>
 <main id="main">
-<div class="dark">
+<div class="dark" id="top">
 <div class="wrap hero">
 <div>
-<p class="eyebrow">Systems Administrator</p>
-<h1>Microsoft 365 <span>&amp; cloud operations.</span></h1>
-<p class="hero-copy">I administer multi-tenant cloud environments, secure access to business systems and resolve complex IT issues. My background spans managed IT services, infrastructure recovery and practical automation.</p>
-<div class="actions"><a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a><a class="button secondary" href="James_Anderson_Resume.pdf" download>Download resume</a></div>
+<p class="eyebrow mono">Systems administration · Microsoft cloud</p>
+<h1>Make the systems people rely on <em>work better.</em></h1>
+<p class="lede">I administer Microsoft 365 environments, secure identity and endpoint access, and take ownership of complex IT problems. My work spans multi-tenant operations, infrastructure recovery and practical automation.</p>
+<div class="actions"><a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a><a class="button secondary" href="https://github.com/cpljames269">GitHub profile ↗</a></div>
 </div>
-<div class="scope" aria-label="Overview of technical responsibilities">
-<div class="scope-top"><strong>My technical focus</strong><span>Cloud &amp; IT operations</span></div>
-<div class="diagram">
-<div class="node core"><b>Microsoft 365 &amp; Entra ID</b><small>Multi-tenant administration</small></div>
-<div class="connector" aria-hidden="true"><i></i><i></i></div>
-<div class="node"><b>Identity &amp; security</b><small>Conditional Access, MFA, Defender</small></div>
-<div class="node"><b>Endpoint management</b><small>Intune, Jamf, NinjaOne</small></div>
-<div class="node"><b>Collaboration</b><small>Exchange, Teams, SharePoint</small></div>
-<div class="node"><b>IT operations</b><small>Tier III support, recovery, automation</small></div>
+<aside class="profile-panel" aria-label="Current managed service environment">
+<div class="panel-top"><strong>Operating footprint</strong><span class="status">Current environment</span></div>
+<div class="stat-grid">
+<div class="stat"><strong>19</strong><span>Client organizations</span></div>
+<div class="stat"><strong>18</strong><span>Microsoft 365 tenants</span></div>
+<div class="stat"><strong>700+</strong><span>Managed endpoints</span></div>
+<div class="stat"><strong>Tier III</strong><span>Escalation and problem resolution</span></div>
 </div>
-<p class="scope-foot">Core responsibilities across the managed service environments I support.</p>
+<div class="panel-foot">MULTI-TENANT MSP OPERATIONS<br>IDENTITY · ENDPOINTS · CLOUD SERVICES</div>
+</aside>
 </div>
+<div class="wrap hero-bottom"><span class="mono">Primary areas of work</span><div class="focus-list"><span>Microsoft 365 & Entra ID</span><span>Intune & endpoint management</span><span>Cloud & infrastructure</span><span>IT automation</span></div></div>
 </div>
-<div class="wrap metrics">
-<div class="metrics-intro"><strong>Current MSP team scope</strong> Supporting multiple organizations in a managed service environment.</div>
-<div class="metric"><strong>19</strong><span>Client organizations</span></div>
-<div class="metric"><strong>18</strong><span>Microsoft 365 tenants</span></div>
-<div class="metric"><strong>700+</strong><span>Managed endpoints</span></div>
-</div>
-</div>
-<section id="work" class="wrap section">
-<div class="section-head"><h2>Selected work</h2><p>Examples from my day-to-day work in managed IT and earlier infrastructure roles.</p></div>
+<section class="wrap section" id="work">
+<div class="section-head"><div><p class="section-no mono">01 / Selected experience</p><h2>Work that solves<br>real problems.</h2></div><p class="section-intro">A few examples of the systems I administer, problems I have worked through and improvements I have delivered.</p></div>
 <article class="case">
-<div><p class="kicker">Identity &amp; access</p><h3>Securing Microsoft 365 environments</h3><p>I audit client Entra Conditional Access policies against a security baseline, document gaps and implement approved changes. I also review third-party application access requests to protect client data.</p><p class="stack-tags">Microsoft 365 · Entra ID · Conditional Access</p></div>
-<div class="process"><span class="process-title">Conditional Access review</span><ol><li><b>Audit</b><span>Compare tenant policies to the baseline.</span></li><li><b>Report</b><span>Identify gaps and document changes.</span></li><li><b>Implement</b><span>Apply approved policy changes.</span></li></ol><p class="process-note">An anonymized overview of the review process.</p></div>
+<div class="case-index">01</div>
+<div><p class="case-kicker">Identity & access</p><h3>Securing Microsoft 365 environments</h3><p class="case-copy">I audit client Microsoft Entra Conditional Access policies against an established security baseline, document gaps and implement approved changes. I also review third-party application access requests before they reach client data.</p><div class="tags"><span class="tag">Microsoft 365</span><span class="tag">Entra ID</span><span class="tag">Conditional Access</span><span class="tag">MFA</span></div></div>
+<div class="case-detail"><div class="detail-label">How I approach a tenant review</div><div class="steps"><div class="step"><b>Assess</b><p>Compare tenant policies and access controls to the baseline.</p></div><div class="step"><b>Document</b><p>Record deviations, risks and recommended changes.</p></div><div class="step"><b>Remediate</b><p>Implement approved changes and verify policy behavior.</p></div></div><p class="detail-note">Client names, tenant identifiers and policy specifics are intentionally omitted.</p></div>
 </article>
 <article class="case">
-<div><p class="kicker">Infrastructure &amp; recovery</p><h3>Rebuilding after ransomware</h3><p>After a ransomware incident at a nationwide print operation, I rebuilt the infrastructure, replaced shared credentials with individual Active Directory accounts and deployed a high-availability Proxmox cluster. All migration downtime was scheduled outside working hours.</p><p class="stack-tags">Proxmox · Active Directory · TrueNAS · Prometheus · Grafana</p></div>
-<div class="process"><span class="process-title">Infrastructure rebuild</span><ol><li><b>Rebuild</b><span>Servers, virtualization and individual access.</span></li><li><b>Protect</b><span>Local backups and daily offsite replication.</span></li><li><b>Monitor</b><span>Prometheus and Grafana visibility.</span></li></ol><p class="process-note">High-level summary; client configuration and network details omitted.</p></div>
+<div class="case-index">02</div>
+<div><p class="case-kicker">Infrastructure recovery</p><h3>Rebuilding after ransomware</h3><p class="case-copy">I rebuilt infrastructure for a nationwide print operation after a ransomware incident. The work included replacing shared credentials with individual Active Directory accounts, consolidating workloads on a high-availability Proxmox cluster and scheduling migration downtime outside business hours.</p><div class="tags"><span class="tag">Proxmox VE</span><span class="tag">Active Directory</span><span class="tag">TrueNAS</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div></div>
+<div class="case-detail"><div class="detail-label">Recovery and resilience</div><div class="steps"><div class="step"><b>Rebuild</b><p>Restore core services and migrate workloads into a managed virtual environment.</p></div><div class="step"><b>Protect</b><p>Configure local backups and daily replication to offsite storage.</p></div><div class="step"><b>Monitor</b><p>Centralize infrastructure visibility with Prometheus and Grafana.</p></div></div><p class="detail-note">A high-level summary; internal network and security details are not published.</p></div>
 </article>
 <article class="case">
-<div><p class="kicker">IT automation</p><h3>Returning time to the support team</h3><p>Technicians were manually turning carrier records into daily order desk call logs for two offices. I automated that report and routine onboarding and offboarding tasks so technicians could spend more time on support requests.</p><p class="stack-tags">Python · Claude Code · PowerShell · NinjaOne</p></div>
-<div class="process"><span class="process-title">Daily call reporting</span><ol><li><b>Collect</b><span>Carrier call detail records.</span></li><li><b>Process</b><span>Automated reporting workflow.</span></li><li><b>Deliver</b><span>Daily call logs for two offices.</span></li></ol></div>
+<div class="case-index">03</div>
+<div><p class="case-kicker">Operations automation</p><h3>Turning manual reporting into a repeatable workflow</h3><p class="case-copy">Technicians were manually converting carrier call-detail records into daily order-desk reports for two offices. I automated the reporting workflow and helped automate routine onboarding and offboarding tasks, reducing repetitive work for the support team.</p><div class="tags"><span class="tag">Python</span><span class="tag">PowerShell</span><span class="tag">NinjaOne</span><span class="tag">Workflow automation</span></div></div>
+<div class="case-detail"><div class="detail-label">Reporting workflow</div><div class="steps"><div class="step"><b>Collect</b><p>Receive call-detail records from the carrier.</p></div><div class="step"><b>Process</b><p>Transform source records into a consistent report.</p></div><div class="step"><b>Deliver</b><p>Provide the daily call log to the order desk.</p></div></div><p class="detail-note">The workflow supports two office locations.</p></div>
 </article>
 </section>
-<section id="expertise" class="tech"><div class="wrap section">
-<div class="section-head"><h2>Technical experience</h2></div>
-<div class="expertise">
-<article><h3>Microsoft cloud &amp; identity</h3><p>Microsoft 365, Entra ID, Exchange Online, Teams, SharePoint, OneDrive, Intune, Defender, Azure, Active Directory and Google Workspace.</p></article>
-<article><h3>Infrastructure &amp; security</h3><p>Windows and Linux servers, Proxmox, Hyper-V, VMware, OPNsense, UniFi, VLANs, backup and restoration, SentinelOne and email authentication.</p></article>
-<article><h3>Support &amp; automation</h3><p>Tier III escalations, Jamf, NinjaOne, PowerShell, Python, Bash, knowledge base documentation, technician training and repeatable workflows.</p></article>
-</div></div></section>
-<section id="projects" class="wrap section">
-<div class="section-head"><h2>Practical projects</h2><p>Small tools for specific IT and operational problems.</p></div>
+<section class="band" id="capabilities"><div class="wrap section">
+<div class="section-head"><div><p class="section-no mono">02 / Technical capabilities</p><h2>Broad hands-on<br>experience.</h2></div><p class="section-intro">The platforms and disciplines I work across, with Microsoft cloud administration at the center.</p></div>
+<div class="capabilities">
+<article class="cap"><p class="mono">01 / Cloud & identity</p><h3>Microsoft platforms</h3><p>Microsoft 365, Entra ID, Exchange Online, Teams, SharePoint, OneDrive, Intune, Defender, Azure, Active Directory and Google Workspace.</p></article>
+<article class="cap"><p class="mono">02 / Infrastructure</p><h3>Systems & security</h3><p>Windows and Linux servers, Proxmox, Hyper-V, VMware, OPNsense, UniFi, VLANs, ZFS, NAS platforms, backup, restoration and endpoint protection.</p></article>
+<article class="cap"><p class="mono">03 / Operations</p><h3>Support & automation</h3><p>Tier III escalation, Jamf, NinjaOne, PowerShell, Bash, Python, incident response, technical documentation, SOPs and technician training.</p></article>
+</div>
+</div></section>
+<section class="wrap section" id="projects">
+<div class="section-head"><div><p class="section-no mono">03 / Selected projects</p><h2>Small tools.<br>Practical outcomes.</h2></div><p class="section-intro">Independent projects focused on document processing, security analysis and common IT workflows.</p></div>
 <div class="projects">
-<article class="project"><h3>Document processing</h3><p>Decodes barcodes on PDF pages to identify which pages belong together.</p><a href="https://github.com/cpljames269/2DMatrixScanner">2DMatrixScanner ↗</a></article>
-<article class="project"><h3>Security alert triage</h3><p>Groups sample alerts by severity and event type and exports a CSV report.</p><a href="https://github.com/cpljames269/AlertTriage">AlertTriage ↗</a></article>
-<article class="project"><h3>Email screening</h3><p>Checks email authentication results and domain patterns for signs of phishing.</p><a href="https://github.com/cpljames269/PhishingDetector">PhishingDetector ↗</a></article>
+<article class="project"><span class="project-mark">PYTHON / DOCUMENTS</span><h3>2DMatrixScanner</h3><p>Decodes barcodes on PDF pages to identify which pages belong together.</p><a href="https://github.com/cpljames269/2DMatrixScanner">View project on GitHub ↗</a></article>
+<article class="project"><span class="project-mark">PYTHON / SECURITY</span><h3>AlertTriage</h3><p>Groups sample security alerts by severity and event type, then exports a CSV report.</p><a href="https://github.com/cpljames269/AlertTriage">View project on GitHub ↗</a></article>
+<article class="project"><span class="project-mark">PYTHON / EMAIL SECURITY</span><h3>PhishingDetector</h3><p>Checks email authentication results and domain patterns for indicators associated with phishing.</p><a href="https://github.com/cpljames269/PhishingDetector">View project on GitHub ↗</a></article>
 </div>
 </section>
-<section id="about" class="wrap section about" style="border-top:1px solid var(--line)">
-<div><h2>Background</h2><p>My work has ranged from building IT environments for small businesses to supporting multiple organizations at a managed service provider. I enjoy the hands-on side of IT: finding the cause of problems, making systems reliable and documenting solutions others can repeat.</p><p>Previously, I administered infrastructure for an e-commerce business and built a tool to synchronize inventory across sales channels.</p></div>
-<div><ul class="credentials">
-<li><strong>B.S. in Cybersecurity</strong><span>University of Phoenix</span></li>
-<li><strong>Certified in Cybersecurity (CC)</strong><span>ISC2</span></li>
-<li><strong>U.S. Army veteran</strong><span>2001–2004</span></li>
-<li><strong>Continuing professional development</strong><span><a href="https://learn.microsoft.com/en-us/users/jamesanderson-1227/">Microsoft Learn profile ↗</a></span></li>
-</ul></div>
+<section class="wrap section" id="about">
+<div class="about-grid">
+<div class="about-copy"><p class="section-no mono">04 / Background</p><h2>Hands-on by nature.<br>Operational by design.</h2><p>I have spent my career building, supporting and restoring business-critical technology. My experience ranges from running IT for a small e-commerce operation to supporting multiple organizations in a managed service environment.</p><p>I enjoy complex troubleshooting, making systems dependable and documenting solutions so the next person can repeat them. I continue to develop my Microsoft cloud and security skills through practical work and Microsoft Learn.</p></div>
+<div><ul class="credentials"><li><strong>B.S. Cybersecurity</strong><span>University of Phoenix</span></li><li><strong>Certified in Cybersecurity (CC)</strong><span>ISC2</span></li><li><strong>U.S. Army veteran</strong><span>2001–2004</span></li><li><strong>Professional development</strong><span><a href="https://learn.microsoft.com/en-us/users/jamesanderson-1227/">Microsoft Learn profile ↗</a></span></li></ul></div>
+</div>
 </section>
-<section id="contact" class="dark"><div class="wrap contact"><div><h2>Get in touch.</h2><p>Professional inquiries: <a href="mailto:cpljames@pm.me">cpljames@pm.me</a></p></div><div class="actions"><a class="button primary" href="mailto:cpljames@pm.me">Email me</a><a class="button secondary" href="James_Anderson_Resume.pdf">View resume ↗</a></div></div></section>
+<section class="dark" id="contact"><div class="wrap contact"><div><p class="section-no mono">05 / Contact</p><h2>Let's talk IT.</h2><p>For professional inquiries, reach me at <a href="mailto:cpljames@pm.me">cpljames@pm.me</a>.</p></div><a class="button primary" href="mailto:cpljames@pm.me">Send an email ↗</a></div></section>
 </main>
-<footer><div class="wrap footer-inner"><span>James Anderson · Systems Administrator</span><div class="footer-links"><a href="https://github.com/cpljames269">GitHub ↗</a><a href="https://learn.microsoft.com/en-us/users/jamesanderson-1227/">Microsoft Learn ↗</a></div></div></footer>
-</body>
-</html>
+<footer><div class="wrap footer"><span>© 2026 James Anderson · Systems Administration</span><div class="footer-links"><a href="https://github.com/cpljames269">GitHub ↗</a><a href="https://learn.microsoft.com/en-us/users/jamesanderson-1227/">Microsoft Learn ↗</a></div></div></footer>
+</body></html>
